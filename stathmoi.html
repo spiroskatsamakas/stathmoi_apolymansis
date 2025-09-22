@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7fc9030d89509e2e7eb5ddd6b6f631d4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7fc9030d89509e2e7eb5ddd6b6f631d4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7fc9030d89509e2e7eb5ddd6b6f631d4 = L.map(
+                "map_7fc9030d89509e2e7eb5ddd6b6f631d4",
+                {
+                    center: [39.6, 22.3],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4aadaabac7af51e60ddbad92e2039f1a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4aadaabac7af51e60ddbad92e2039f1a.addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var marker_7a118addaa79b31fe6f7ddafe4e56e95 = L.marker(
+                [39.746543, 22.470769],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_e52003660d74525300ecf1f98943c312 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8616188e9bcb2b9f65fd13717df3264 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31c24e9467a1ede0984a699e50c1eaa1 = $(`<div id="html_31c24e9467a1ede0984a699e50c1eaa1" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΛΑΡΙΣΑΣ</b><br>Γυρτώνη (Γέφυρα – Παλιά καντίνα)</div>`)[0];
+                popup_b8616188e9bcb2b9f65fd13717df3264.setContent(html_31c24e9467a1ede0984a699e50c1eaa1);
+            
+        
+
+        marker_7a118addaa79b31fe6f7ddafe4e56e95.bindPopup(popup_b8616188e9bcb2b9f65fd13717df3264)
+        ;
+
+        
+    
+    
+                marker_7a118addaa79b31fe6f7ddafe4e56e95.setIcon(icon_e52003660d74525300ecf1f98943c312);
+            
+    
+            var marker_b7e4f7f9a57cc65a20bb4965ecbc209b = L.marker(
+                [39.764211, 22.376032],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_20c54250bf14c37a6851d83563d87d53 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ea8ca3222bfdb31f75e026d98eaf1e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_814631b2710902b13defed5b8411eead = $(`<div id="html_814631b2710902b13defed5b8411eead" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΛΑΡΙΣΑΣ</b><br>Βρυότοπος (Φανάρια)</div>`)[0];
+                popup_9ea8ca3222bfdb31f75e026d98eaf1e5.setContent(html_814631b2710902b13defed5b8411eead);
+            
+        
+
+        marker_b7e4f7f9a57cc65a20bb4965ecbc209b.bindPopup(popup_9ea8ca3222bfdb31f75e026d98eaf1e5)
+        ;
+
+        
+    
+    
+                marker_b7e4f7f9a57cc65a20bb4965ecbc209b.setIcon(icon_20c54250bf14c37a6851d83563d87d53);
+            
+    
+            var marker_1f10ee6da3b774c5af33ee067cfe3536 = L.marker(
+                [39.72451, 22.154485],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_ece93a45e858a1f72d7a7ea01f099ef0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1b1f5b942dd5a976a557d7345ae75561 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b7068519f13a8d6a0633df7cd96d20a = $(`<div id="html_6b7068519f13a8d6a0633df7cd96d20a" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΛΑΡΙΣΑΣ</b><br>Δαμάσι (μετά το μνημείο προς Μεσοχώρι)</div>`)[0];
+                popup_1b1f5b942dd5a976a557d7345ae75561.setContent(html_6b7068519f13a8d6a0633df7cd96d20a);
+            
+        
+
+        marker_1f10ee6da3b774c5af33ee067cfe3536.bindPopup(popup_1b1f5b942dd5a976a557d7345ae75561)
+        ;
+
+        
+    
+    
+                marker_1f10ee6da3b774c5af33ee067cfe3536.setIcon(icon_ece93a45e858a1f72d7a7ea01f099ef0);
+            
+    
+            var marker_8fc191172b39c03f478cd3de0a2feeab = L.marker(
+                [39.754667, 22.103564],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_36a3683f97441a07b54558ec475e7160 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9ef72779781b46a7408a62af1358ff4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01dc4e699d2c4ea6efeb71f733d07c09 = $(`<div id="html_01dc4e699d2c4ea6efeb71f733d07c09" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΛΑΡΙΣΑΣ</b><br>Μεσοχώρι (πριν τη διασταύρωση προς Βερδικούσια)</div>`)[0];
+                popup_d9ef72779781b46a7408a62af1358ff4.setContent(html_01dc4e699d2c4ea6efeb71f733d07c09);
+            
+        
+
+        marker_8fc191172b39c03f478cd3de0a2feeab.bindPopup(popup_d9ef72779781b46a7408a62af1358ff4)
+        ;
+
+        
+    
+    
+                marker_8fc191172b39c03f478cd3de0a2feeab.setIcon(icon_36a3683f97441a07b54558ec475e7160);
+            
+    
+            var marker_ea461db36039759f7038693b99900246 = L.marker(
+                [39.306746, 22.384316],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_0941c54c975eb41b94ad0c25d9025239 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0c6d1da51d5b509eb5504d9ea54556e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db38cd6468e353187d253ecf864b35d0 = $(`<div id="html_db38cd6468e353187d253ecf864b35d0" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΛΑΡΙΣΑΣ</b><br>Φάρσαλα (μετά το LIDL προς Λάρισα)</div>`)[0];
+                popup_0c6d1da51d5b509eb5504d9ea54556e1.setContent(html_db38cd6468e353187d253ecf864b35d0);
+            
+        
+
+        marker_ea461db36039759f7038693b99900246.bindPopup(popup_0c6d1da51d5b509eb5504d9ea54556e1)
+        ;
+
+        
+    
+    
+                marker_ea461db36039759f7038693b99900246.setIcon(icon_0941c54c975eb41b94ad0c25d9025239);
+            
+    
+            var marker_d6903062e490ff1ddaff5e250685092c = L.marker(
+                [39.946359, 22.165997],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_f792a5a67726cdcd684242f6762dbd31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebe79873809708abcdc8b7f3fcd26e74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2a38286282da6675e5e6f8a89382597 = $(`<div id="html_f2a38286282da6675e5e6f8a89382597" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΛΑΡΙΣΑΣ</b><br>Μικρό Ελευθεροχώρι</div>`)[0];
+                popup_ebe79873809708abcdc8b7f3fcd26e74.setContent(html_f2a38286282da6675e5e6f8a89382597);
+            
+        
+
+        marker_d6903062e490ff1ddaff5e250685092c.bindPopup(popup_ebe79873809708abcdc8b7f3fcd26e74)
+        ;
+
+        
+    
+    
+                marker_d6903062e490ff1ddaff5e250685092c.setIcon(icon_f792a5a67726cdcd684242f6762dbd31);
+            
+    
+            var marker_4a922d7f3b1d2491b1dff20a704874e3 = L.marker(
+                [39.424499, 21.664656],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_84966fb354f4186268ba4ab7e34c5f60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34a4061044fc474d183b95980608ed34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_765b9d914818d9dfe78f026171f51f81 = $(`<div id="html_765b9d914818d9dfe78f026171f51f81" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΚΑΡΔΙΤΣΑΣ</b><br>Μουζάκι (Parking Μουζακίου)</div>`)[0];
+                popup_34a4061044fc474d183b95980608ed34.setContent(html_765b9d914818d9dfe78f026171f51f81);
+            
+        
+
+        marker_4a922d7f3b1d2491b1dff20a704874e3.bindPopup(popup_34a4061044fc474d183b95980608ed34)
+        ;
+
+        
+    
+    
+                marker_4a922d7f3b1d2491b1dff20a704874e3.setIcon(icon_84966fb354f4186268ba4ab7e34c5f60);
+            
+    
+            var marker_2727e7faba57e6d4ec3df6438717aa6a = L.marker(
+                [39.323661, 22.104169],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_03ceffc10ea625d74169f23ca2403961 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6cb40236dd80c9d54d4d53ba6d858aca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffaeed0c2b66635e92417591c6ffc4f6 = $(`<div id="html_ffaeed0c2b66635e92417591c6ffc4f6" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΚΑΡΔΙΤΣΑΣ</b><br>Σοφάδες (κλειστό βενζινάδικο ΒΡ)</div>`)[0];
+                popup_6cb40236dd80c9d54d4d53ba6d858aca.setContent(html_ffaeed0c2b66635e92417591c6ffc4f6);
+            
+        
+
+        marker_2727e7faba57e6d4ec3df6438717aa6a.bindPopup(popup_6cb40236dd80c9d54d4d53ba6d858aca)
+        ;
+
+        
+    
+    
+                marker_2727e7faba57e6d4ec3df6438717aa6a.setIcon(icon_03ceffc10ea625d74169f23ca2403961);
+            
+    
+            var marker_2e5e655ed84706abbd5cf3030dcddcc4 = L.marker(
+                [39.455237, 22.067596],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_9cbac270f190c24fcf773ae0993ee0ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f09e75d2ea4f36a74feede71054b9027 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fce48aa8cf28ccd7b8206c2f1329472f = $(`<div id="html_fce48aa8cf28ccd7b8206c2f1329472f" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΚΑΡΔΙΤΣΑΣ</b><br>Παλαμάς (Κοιμητήριο Παλαμά)</div>`)[0];
+                popup_f09e75d2ea4f36a74feede71054b9027.setContent(html_fce48aa8cf28ccd7b8206c2f1329472f);
+            
+        
+
+        marker_2e5e655ed84706abbd5cf3030dcddcc4.bindPopup(popup_f09e75d2ea4f36a74feede71054b9027)
+        ;
+
+        
+    
+    
+                marker_2e5e655ed84706abbd5cf3030dcddcc4.setIcon(icon_9cbac270f190c24fcf773ae0993ee0ae);
+            
+    
+            var marker_646cabead07804ae63ea433b28e955ea = L.marker(
+                [39.37538, 21.939755],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_3d70ac051e9987d490a1a6e82bf489cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8c1e73e62fd9148d4fa21601a081bc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f2c383ea0712601f482103f80354ece = $(`<div id="html_9f2c383ea0712601f482103f80354ece" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΚΑΡΔΙΤΣΑΣ</b><br>Ραστώνη</div>`)[0];
+                popup_f8c1e73e62fd9148d4fa21601a081bc3.setContent(html_9f2c383ea0712601f482103f80354ece);
+            
+        
+
+        marker_646cabead07804ae63ea433b28e955ea.bindPopup(popup_f8c1e73e62fd9148d4fa21601a081bc3)
+        ;
+
+        
+    
+    
+                marker_646cabead07804ae63ea433b28e955ea.setIcon(icon_3d70ac051e9987d490a1a6e82bf489cf);
+            
+    
+            var marker_7588a437977251c5b69b358bdc83d110 = L.marker(
+                [39.573797, 21.984688],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_2d732aea659c399dfeecd7384d50ce44 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9c720e37aa5ffba6687fd4760fd42da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a418efd3ea1458b5b6410fcf8cb81a54 = $(`<div id="html_a418efd3ea1458b5b6410fcf8cb81a54" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΤΡΙΚΑΛΩΝ</b><br>Γεωργανάδες</div>`)[0];
+                popup_c9c720e37aa5ffba6687fd4760fd42da.setContent(html_a418efd3ea1458b5b6410fcf8cb81a54);
+            
+        
+
+        marker_7588a437977251c5b69b358bdc83d110.bindPopup(popup_c9c720e37aa5ffba6687fd4760fd42da)
+        ;
+
+        
+    
+    
+                marker_7588a437977251c5b69b358bdc83d110.setIcon(icon_2d732aea659c399dfeecd7384d50ce44);
+            
+    
+            var marker_cd7d5079e87cf1e4e0f605c5dbc4a39d = L.marker(
+                [39.528879, 21.742283],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_75ec42fe079bbf8689ec8196727ff7b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_282ac4356df262a2ae440c919c0e412a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca5e9676a9277e80b1f1ea2bfc80e2a3 = $(`<div id="html_ca5e9676a9277e80b1f1ea2bfc80e2a3" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΤΡΙΚΑΛΩΝ</b><br>Έξοδος προς Πύλη</div>`)[0];
+                popup_282ac4356df262a2ae440c919c0e412a.setContent(html_ca5e9676a9277e80b1f1ea2bfc80e2a3);
+            
+        
+
+        marker_cd7d5079e87cf1e4e0f605c5dbc4a39d.bindPopup(popup_282ac4356df262a2ae440c919c0e412a)
+        ;
+
+        
+    
+    
+                marker_cd7d5079e87cf1e4e0f605c5dbc4a39d.setIcon(icon_75ec42fe079bbf8689ec8196727ff7b4);
+            
+    
+            var marker_624d06256f502a5b418331a157da80fc = L.marker(
+                [39.578515, 21.723161],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_7ee3594b8131087a15e45e2fffe2b90a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8b19e388d37b37c62c90c43b90547fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd6756066ae67d92c7d3abb58ae4ea22 = $(`<div id="html_fd6756066ae67d92c7d3abb58ae4ea22" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΤΡΙΚΑΛΩΝ</b><br>Άγιοι Απόστολοι</div>`)[0];
+                popup_c8b19e388d37b37c62c90c43b90547fa.setContent(html_fd6756066ae67d92c7d3abb58ae4ea22);
+            
+        
+
+        marker_624d06256f502a5b418331a157da80fc.bindPopup(popup_c8b19e388d37b37c62c90c43b90547fa)
+        ;
+
+        
+    
+    
+                marker_624d06256f502a5b418331a157da80fc.setIcon(icon_7ee3594b8131087a15e45e2fffe2b90a);
+            
+    
+            var marker_5baca1e038b32824afda027b905c9fb3 = L.marker(
+                [39.351477, 22.923016],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_26a28be270ba126b75ea3fd5edff462f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_07a48561080cc6e7ac00d76a567155a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52350e79e206c85baf106a6be78fa9fa = $(`<div id="html_52350e79e206c85baf106a6be78fa9fa" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΜΑΓΝΗΣΙΑΣ</b><br>Βιολογικός Βόλου</div>`)[0];
+                popup_07a48561080cc6e7ac00d76a567155a5.setContent(html_52350e79e206c85baf106a6be78fa9fa);
+            
+        
+
+        marker_5baca1e038b32824afda027b905c9fb3.bindPopup(popup_07a48561080cc6e7ac00d76a567155a5)
+        ;
+
+        
+    
+    
+                marker_5baca1e038b32824afda027b905c9fb3.setIcon(icon_26a28be270ba126b75ea3fd5edff462f);
+            
+    
+            var marker_34e6b88fec9d7a66d5789628399fb7d7 = L.marker(
+                [39.175304, 22.753408],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_689b82936c05af4f8991ac8368f0f181 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a7524f3a855b83fbccc46aa214e1078 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42d05975e82e8e35fc32d3ca160fc805 = $(`<div id="html_42d05975e82e8e35fc32d3ca160fc805" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΜΑΓΝΗΣΙΑΣ</b><br>Αλμυρός</div>`)[0];
+                popup_6a7524f3a855b83fbccc46aa214e1078.setContent(html_42d05975e82e8e35fc32d3ca160fc805);
+            
+        
+
+        marker_34e6b88fec9d7a66d5789628399fb7d7.bindPopup(popup_6a7524f3a855b83fbccc46aa214e1078)
+        ;
+
+        
+    
+    
+                marker_34e6b88fec9d7a66d5789628399fb7d7.setIcon(icon_689b82936c05af4f8991ac8368f0f181);
+            
+    
+            var marker_605df8d3c033a850fe6fd373f6b56d72 = L.marker(
+                [39.387062, 22.769898],
+                {
+}
+            ).addTo(map_7fc9030d89509e2e7eb5ddd6b6f631d4);
+        
+    
+            var icon_fb42b9f6579134c1a0191b2de4cae77a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c998026f9972a028c7b44ebf22bfc28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c1b67178e5d6e514627cc48753ef2db = $(`<div id="html_1c1b67178e5d6e514627cc48753ef2db" style="width: 100.0%; height: 100.0%;"><b>ΠΕ ΜΑΓΝΗΣΙΑΣ</b><br>ΠΕΒ</div>`)[0];
+                popup_9c998026f9972a028c7b44ebf22bfc28.setContent(html_1c1b67178e5d6e514627cc48753ef2db);
+            
+        
+
+        marker_605df8d3c033a850fe6fd373f6b56d72.bindPopup(popup_9c998026f9972a028c7b44ebf22bfc28)
+        ;
+
+        
+    
+    
+                marker_605df8d3c033a850fe6fd373f6b56d72.setIcon(icon_fb42b9f6579134c1a0191b2de4cae77a);
+            
+</script>
+</html>
